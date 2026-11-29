@@ -1,5 +1,7 @@
 # RxJS — Do not fear the Algebra
 
+*with the help of GPT-6.2 Astra*
+
 **Learning Reactive Programming from the perspective of an Algebra**
 
 An educational endeavour by Hans Schenker, developed with the help of **OpenAI GPT-Astra 6.2** (project attribution for ChatGPT, GPT-6.2).
@@ -95,6 +97,7 @@ The pipeline composes value transformation, timing and execution policies. It do
 - [02 — From Relational Algebra to RxJS](docs/02-relational-heritage.md): LINQ heritage and the relational operator correspondences.
 - [03 — Value, Time and Execution](docs/03-three-algebras.md): three dimensions of reactive computation.
 - [04 — Teaching and Learning Plan](docs/04-teaching-plan.md): five stages, lesson method and exercises.
+- [05 — The Algebra of Execution](docs/05-algebra-of-execution.md): Meijer's analysis of time, pull–push duality, concurrency, schedulers and virtual execution (22 sections).
 - [Contributors and attribution](CONTRIBUTORS.md).
 
 ## Initial sessions
