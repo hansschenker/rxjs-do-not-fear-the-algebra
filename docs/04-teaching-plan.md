@@ -6,7 +6,7 @@ Learn reactive programming from the perspective of an algebra. Replace memorizat
 
 ## Curriculum versus learning methodology
 
-The official [master syllabus](../SYLLABUS.md) organizes **three parts and nine chapters**: The Algebra, The Machine, The Synthesis. The four Machine responsibilities each receive a dedicated chapter; the capstone synthesizes the course. See the [detailed table of contents](../TABLE-OF-CONTENTS.md).
+The official [master syllabus](../SYLLABUS.md) organizes **three parts and nine chapters**: The Algebra, The Machine, The Synthesis. Description introduces the blueprint before the three runtime responsibilities (Connection, Execution and Distribution), each in a dedicated chapter; the capstone synthesizes the course. See the [detailed table of contents](../TABLE-OF-CONTENTS.md).
 
 The five stages below describe how learning proceeds throughout that architecture. Every individual lesson follows Intuition → Specification → Verification. The two organizational levels complement, rather than replace, one another.
 
@@ -18,7 +18,7 @@ Keep the five stages below as a reusable learning method rather than interpretin
 
 ## Stage 1 — Learn the building blocks
 
-**Vocabulary:** Recognize Observable descriptions, values, signals, observers, subscriptions, schedulers and user functions. Distinguish on-demand and independent production from individual and shared distribution. Use the five foundational players (Observable, subscribe, Subscription, Subject and Observer), and separate Production, Distribution, Connection, Execution and Consumption. See [Dataflow Machine and Essentials](06-dataflow-machine-and-essentials.md). Identify value histories and terminal/lifecycle events.
+**Vocabulary:** Recognize Observable descriptions, values, signals, observers, subscriptions, schedulers and user functions. Distinguish on-demand and independent production from individual and shared distribution. Use the five foundational players (Observable, subscribe, Subscription, Subject and Observer), and separate Description from Connection, Execution (including owned production or external signal acquisition), Distribution and Consumption. See [Dataflow Machine and Essentials](06-dataflow-machine-and-essentials.md). Identify value histories and terminal/lifecycle events.
 
 Learning activity: given an Observable example, label its source, payload type, subscription and sink. Explain what exists at construction time and what occurs upon connection.
 
@@ -103,7 +103,7 @@ A concise operator overview card should open an operator lesson: behaviour famil
 |---|---|---|
 | 1 | [Abstract Algebra](00-abstract-algebra.md) | Clock arithmetic, closure and abstract laws |
 | 2 | [Composition](11-composition.md) | Regroup and reorder functions; construct an expression |
-| 3 | [Production](07-production.md) | Compare source activation and subscriber traces |
+| 3 | [Description](07-production.md) | Construct the pipeline blueprint; compare source activation and subscriber traces |
 | 4 | [Connection](08-connection.md) | Draw a subscription graph; verify teardown |
 | 5 | [Execution](09-execution.md) | Compare inner lifetimes and projection evaluation |
 | 6 | [Distribution](10-distribution.md) | Verify shared connection and replay |

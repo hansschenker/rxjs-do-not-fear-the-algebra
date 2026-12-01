@@ -8,22 +8,23 @@
 
 > The Algebra describes. The Machine executes.
 
-## The runtime architecture
+## Description and the runtime architecture
 
 | Term | Meaning |
 |---|---|
-| Production | Generation or acquisition of information |
+| Description | Blueprint of the Observable pipeline, constructed before evaluation |
 | Connection | A subscription relationship, including its lifetime |
-| Execution | A particular evaluation of a computation description |
+| Execution | A particular evaluation of the blueprint, including owned production or acquisition of external signals |
 | Distribution | Delivery of an execution's signals to consumers |
 | Consumption | Receipt and use of signals by an Observer |
 
-Production is on-demand or independent of the consumer subscription. Distribution is individual/unicast or shared/multicast. A shared on-demand source is possible. A Subject is the fundamental multicast mechanism, not an obligatory pipeline stage.
+Description is the initial phase; Connection, Execution, Distribution and Consumption describe runtime relationships. Production is a constituent aspect of execution semantics: generation of signals by an owned or external producer. Production is on-demand or independent of the consumer subscription. Distribution is individual/unicast or shared/multicast. A shared on-demand source is possible. A Subject is the fundamental multicast mechanism, not an obligatory pipeline stage.
 
 ## Behavior and specification
 
 | Term | Meaning |
 |---|---|
+| Production | Generation of information by a producer; execution may own that producer or receive its signals |
 | Value | Domain-specific payload |
 | Signal | Teaching vocabulary for value, control and terminal information; RxJS protocol names remain unchanged |
 | State | Snapshot of information retained by an execution |
@@ -39,6 +40,6 @@ Production is on-demand or independent of the consumer subscription. Distributio
 
 ## Three complementary views
 
-Composition: pure, map, combine, flatten, bind, share. Runtime: production, connection, execution, distribution and consumption. Behavior: Value, Time and Execution. These views answer different questions, not competing definitions.
+Composition / Description: pure, map, combine, flatten, bind, share. Runtime: connection, execution (including production), distribution and consumption. Behavior: Value, Time and Execution. These views answer different questions, not competing definitions.
 
 Read [Dataflow Machine overview](../docs/06-dataflow-machine-and-essentials.md) and the four dedicated Machine chapters. [Annex index](README.md).

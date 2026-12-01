@@ -21,7 +21,7 @@ Basic JavaScript, TypeScript functions and types, and the ability to run a small
 On completion, learners should be able to:
 
 - Recognize algebraic structures, composition and the conditions behind rewrite laws.
-- Distinguish Production, Connection, Execution, Distribution and Consumption.
+- Distinguish Description, Connection, Execution, Distribution and Consumption. Treat production as part of execution semantics, while recognizing independently active external producers.
 - Read Cω-inspired signatures and choose operations based on behavior and policies.
 - Construct timed, stateful, cancellable and shared reactive expressions.
 - Predict and verify output signals, time, subscription lifetimes and teardown.
@@ -37,7 +37,7 @@ On completion, learners should be able to:
 
 ```mermaid
 flowchart TD
-  A["I — The Algebra: elements, operations, laws"] --> M["II — The Machine: four responsibilities"]
+  A["I — The Algebra: elements, operations, laws"] --> M["II — The Machine: blueprint and runtime"]
   M --> S["III — The Synthesis: operator families, time, capstone"]
 ```
 
@@ -47,9 +47,9 @@ flowchart TD
 |---|---|---|
 | 1 | [What is an Algebra?](docs/00-abstract-algebra.md) | Identify elements, operations and laws; explain the clock group and monoid examples |
 | 2 | [The Algebra of Composition](docs/11-composition.md) | Compose typed functions and pipeable operators; distinguish construction from evaluation |
-| 3 | [Production — The Observable](docs/07-production.md) | Identify source generation, cardinality and on-demand versus independent production |
+| 3 | [Description — The Observable](docs/07-production.md) | Construct the pipeline blueprint; identify sources, cardinality and producer activation policies |
 | 4 | [Connection — The Subscription](docs/08-connection.md) | Explain the Observer protocol, connection graph, lifetime and teardown |
-| 5 | [Execution — The Running Computation](docs/09-execution.md) | Explain activation, concurrency, admission, projection evaluation and cancellation |
+| 5 | [Execution — The Running Computation](docs/09-execution.md) | Explain activation, production/acquisition, concurrency, admission, projection evaluation and cancellation |
 | 6 | [Distribution — The Subject](docs/10-distribution.md) | Distinguish individual/shared topology, connector variants, connection and replay policies |
 | 7 | [The Operator Algebra](docs/12-operator-algebra.md) | Use six Essentials and complementary selection/state operators; discover families, laws and decompositions |
 | 8 | [Adding Time and Coordination](docs/13-time-and-coordination.md) | Connect FRP, time sources and schedulers to temporal and coordination policies |
@@ -67,16 +67,16 @@ Evidence: explain a composition law with its assumptions and produce a counterex
 
 ## Part II — The Machine
 
-**Chapters 3–6.** Four chapters for four runtime responsibilities. The Observer is the common consumption role, not a missing fifth machine chapter.
+**Chapters 3–6.** Four chapters for the initial Description phase and three primary runtime responsibilities: Connection, Execution and Distribution. The Observer is the common consumption role, not a missing fifth machine chapter.
 
 | Responsibility | Fundamental player | Experiment |
 |---|---|---|
-| Production | Observable | Compare independent and subscription-activated sources |
+| Description | Observable | Construct a blueprint; verify that a cold pipeline does not execute before subscription |
 | Connection | Subscription | Open, close and inspect connection lifetime |
-| Execution | subscribe() / running computation | Compare overlap, queue, replace and ignore |
+| Execution | subscribe() / running computation | Compare owned and external production, then overlap, queue, replace and ignore |
 | Distribution | Subject | Compare individual versus shared execution and replay |
 
-These responsibilities interact, but cold/hot production is not the same as unicast/multicast distribution. A Subject is needed for the canonical Subject-based multicast mechanism, not every execution.
+Production is part of execution semantics: an execution starts an owned producer or receives externally generated signals. These responsibilities interact, but cold/hot production is not the same as unicast/multicast distribution. A Subject is needed for the canonical Subject-based multicast mechanism, not every execution.
 
 The four-player laboratory uses common timed traces, subscription intervals and reproducible TestScheduler examples. The learner predicts behavior before verifying it.
 

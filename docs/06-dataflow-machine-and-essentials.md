@@ -28,8 +28,8 @@ A cold producer generally starts for each subscription. An independently live pr
 
 | Responsibility | Fundamental player | Meaning |
 |---|---|---|
-| Production | Observable | Describes how a dataflow produces or obtains signals |
-| Execution | subscribe() | Activates evaluation or connects to an existing execution |
+| Description | Observable | Constructs the blueprint of the dataflow before evaluation |
+| Execution | subscribe() | Activates evaluation, including owned source production, or connects to an existing execution |
 | Connection | Subscription | Represents and manages connection lifetime and teardown |
 | Distribution | Subject | Multicasts signals to connected Observers |
 | Consumption | Observer | Receives next, error and complete signals |
@@ -50,14 +50,17 @@ Connections can also exist inside the pipeline, including inner connections mana
 
 ## 3. Production versus Distribution
 
-We use four explicit concepts: **Production, Distribution, Connection, Execution**. Consumption identifies the receiving role.
+We use four primary concepts: **Description, Connection, Execution, Distribution**. Consumption identifies the receiving role. Description is the initial construction phase, whereas Connection, Execution and Distribution concern runtime behavior. Production is studied within Execution, not as another top-level phase.
+
+An execution can generate values through an owned source or receive values from an independently active producer. Production and distribution remain distinct behavioral policies; grouping production under Execution does not make cold/hot synonymous with unicast/multicast.
 
 | Dimension | Question | Example policies |
 |---|---|---|
-| Production | When and how is the producer active? | On-demand / independent (cold / hot) |
+| Description | What computation is being constructed? | Sources, operators, domain functions and policies |
+| Production (within execution semantics) | When and how is the producer active? | On-demand / independent (cold / hot) |
 | Distribution | How is execution shared among consumers? | Individual / shared (unicast / multicast) |
 | Connection | When is the upstream relationship opened and closed? | Per subscriber, reference-counted, explicit, scoped |
-| Execution | How is the computation evaluated? | Synchronous, scheduled, overlap, queue, replace, ignore |
+| Execution | How is the computation evaluated and supplied with signals? | Source generation/acquisition, synchronous or scheduled evaluation, overlap, queue, replace, ignore |
 
 Cold/hot characterizes the relationship between production and subscription. Unicast/multicast characterizes distribution. These are not synonyms. Specify which producer and which connection are being discussed.
 

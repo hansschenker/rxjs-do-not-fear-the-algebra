@@ -7,7 +7,7 @@ For each operator or pipeline, begin with a concrete story. Specify types, state
 ## Design review
 
 - [ ] Identify source values and domain functions; keep effects at boundaries.
-- [ ] Distinguish production, connection, execution, distribution and consumption.
+- [ ] Distinguish Description (construction) from Connection, Execution (including production), Distribution and Consumption. Identify whether the producer is owned by the execution or independently active.
 - [ ] State value cardinality and the intended output structure.
 - [ ] Name timing sources, schedulers, trigger and readiness rules.
 - [ ] Identify operator state and reset conditions.

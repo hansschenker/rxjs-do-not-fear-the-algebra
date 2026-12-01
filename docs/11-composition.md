@@ -101,4 +101,4 @@ Read [our original introduction](01-algebra.md) for the grammar, value histories
 
 For a deeper verification framework, see [Algebraic laws](../reference/algebraic-laws.md).
 
-**Next:** [Production — The Observable](07-production.md). Return to [syllabus](../SYLLABUS.md).
+**Next:** [Description — The Observable](07-production.md). Return to [syllabus](../SYLLABUS.md).

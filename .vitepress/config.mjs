@@ -25,7 +25,7 @@ const sidebar = [
     "text": "Part II — The Machine",
     "items": [
       {
-        "text": "03 · Production — Observable",
+        "text": "03 · Description — Observable",
         "link": "/docs/07-production"
       },
       {

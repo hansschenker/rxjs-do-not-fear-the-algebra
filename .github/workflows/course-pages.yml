@@ -6,6 +6,12 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish the validated course to GitHub Pages'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -40,7 +46,7 @@ jobs:
   deploy:
     name: Deploy course to GitHub Pages
     needs: build
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.publish == true
     runs-on: ubuntu-latest
     permissions:
       contents: read

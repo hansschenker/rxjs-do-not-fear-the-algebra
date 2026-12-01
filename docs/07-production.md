@@ -1,10 +1,22 @@
-# Production — The Observable
+# Description — The Observable
 
 *Part II · Chapter 3 · RxJS — Do not fear the Algebra*
 
 > The Observable describes.
 
 ## 1. Intuition: a description, not a running producer
+
+**Description is the initial phase of programming with RxJS.** We construct the blueprint of the Observable pipeline before activating it. The blueprint identifies the sources, transformations, coordination rules, temporal policies, inner execution policies and optional sharing behavior.
+
+```mermaid
+flowchart LR
+  S["Source descriptions"] --> P["Compose operators"]
+  F["Domain functions and policies"] --> P
+  P --> D["Observable blueprint"]
+  D -->|subscribe| E["Running execution"]
+```
+
+The first three nodes belong to expression construction. Subscription crosses the boundary into evaluation. Creating a pipeline does not by itself subscribe to its sources or evaluate its per-emission projections. JavaScript still evaluates arguments and invokes operator constructors during construction.
 
 A source supplies signals. An Observable describes how a consumer obtains them. Sometimes connecting starts a new producer; sometimes it attaches to an external producer already active. Operators compose descriptions rather than immediately subscribing to their inputs.
 
@@ -17,9 +29,11 @@ flowchart LR
   E --> O["Observer"]
 ```
 
-The diagram expresses roles, not an obligatory allocation of objects.
+The diagram expresses roles, not an obligatory allocation of objects. Production is the generation of signals, not the construction of this blueprint. We study production under **Execution**: an execution may start an owned producer or obtain signals from an external producer already running.
 
 ## 2. Production versus distribution
+
+These are two policies the blueprint can describe. Production belongs to the behavior of the running producer; distribution determines how an execution delivers its signals. Neither is the initial construction phase.
 
 | Question | Policy | Example |
 |---|---|---|
@@ -64,6 +78,23 @@ A value history can be represented as an ordered list of (time, value) pairs. Th
 No assumption that every source is asynchronous. of and iterable conversion often emit synchronously. No assumption that all from inputs are cold or repeatable: an iterator can be single-use and a Promise can be eager.
 
 ## 5. Specification: construction and activation
+
+First build an Observable pipeline, then activate it:
+
+```ts
+import { of, filter, map } from 'rxjs';
+
+// Description — construct the blueprint.
+const values$ = of(1, 2, 3, 4).pipe(
+  filter(n => n % 2 === 0),
+  map(n => n * 10)
+);
+
+// Execution — activate the described computation.
+values$.subscribe(console.log); // 20, 40
+```
+
+Before subscription, this cold pipeline has not produced its sequence or applied the predicate and projection to its values. Compare this with an instrumented source:
 
 ```ts
 import { defer, of } from 'rxjs';
@@ -127,6 +158,6 @@ Predict first, then run. Extend the experiment by adding timestamps and subscrip
 
 ## 8. What to remember
 
-The Observable describes how information enters a computation. The producer can be independent of the description's subscription. Distribution is a separate concern. Values, time and lifecycle together explain what occurs.
+The Observable is the blueprint of a reactive computation. Description is construction; Execution is evaluation, including production by owned sources or consumption of independently produced signals. Connection manages lifetime, Distribution determines delivery, and the Observer consumes signals. Values, time and lifecycle together explain what occurs.
 
 **Next:** [Connection — The Subscription](08-connection.md). Return to [syllabus](../SYLLABUS.md).

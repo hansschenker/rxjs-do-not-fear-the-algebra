@@ -25,7 +25,7 @@ features:
     link: /docs/00-abstract-algebra
     linkText: Chapters 1–2
   - title: II — The Machine
-    details: Understand Production, Connection, Execution and Distribution through four dedicated chapters.
+    details: Construct the Observable blueprint (Description), then understand Connection, Execution including production, and Distribution through four dedicated chapters.
     link: /docs/07-production
     linkText: Chapters 3–6
   - title: III — The Synthesis

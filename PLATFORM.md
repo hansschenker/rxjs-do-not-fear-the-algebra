@@ -14,7 +14,7 @@ The existing Markdown course is the single source of truth. VitePress runs at th
 | .vitepress/theme/ | Default VitePress theme with RxJS-inspired colors |
 | public/algebra-watch.svg | Original vector adaptation of the Algebra Watch motif |
 | scripts/ | Local document link and generated page checks |
-| .github/workflows/course-pages.yml | Build checks on main/PRs; Pages publication from main |
+| .github/workflows/course-pages.yml | Build checks on main/PRs; opt-in Pages publication from main |
 
 Dependencies are pinned at the direct-dependency level: VitePress 1.6.4, Mermaid 11.17.2, vitepress-plugin-mermaid 2.0.17, markdown-it-mathjax3 4.3.2, RxJS 7.8.2. Vite is a dependency of VitePress. Node.js 22 or newer is required. Generate and commit package-lock.json at the first successful dependency installation so future CI uses npm ci; until then the workflow uses npm install. Do not commit node_modules or generated VitePress output.
 
@@ -37,13 +37,15 @@ npm run docs:preview
 
 The build runs the link-target check, VitePress compilation with its normal dead-link validation, and a smoke test for generated course pages. Preview the landing page, all three chapter groups, local search, a Mermaid diagram, an equation and mobile/dark layouts. Static smoke checks do not substitute for interactive browser testing.
 
-## GitHub Pages — one-time setup
+## GitHub Pages — deferred until course validation
+
+During Course Validation, ordinary pushes and pull requests build and verify the website but do not deploy it. Keep Pages disabled until we choose to launch. Once the course is ready for publication, follow this one-time setup:
 
 1. In [repository Settings → Pages](https://github.com/hansschenker/rxjs-do-not-fear-the-algebra/settings/pages), select **GitHub Actions** under Build and deployment → Source.
-2. Open [Actions](https://github.com/hansschenker/rxjs-do-not-fear-the-algebra/actions/workflows/course-pages.yml) and run **Course platform — build and deploy** on main if a successful deployment has not already occurred.
+2. Open [Actions](https://github.com/hansschenker/rxjs-do-not-fear-the-algebra/actions/workflows/course-pages.yml) and run **Course platform — build and deploy** on main and select the `publish` input. Leave it unchecked for build-only validation.
 3. Confirm both the build and deployment jobs succeed. The intended published address is [https://hansschenker.github.io/rxjs-do-not-fear-the-algebra/](https://hansschenker.github.io/rxjs-do-not-fear-the-algebra/).
 
-The build job runs independently of Pages settings and validates pull requests. Only main pushes and manual runs on main publish. No personal access token or additional secret is needed after Pages is configured. The deployment environment may require maintainer approval if repository rules specify it. A successful build alone is not confirmation of publication.
+The build job runs independently of Pages settings and validates pull requests. Only an explicitly opted-in manual workflow run on main publishes; ordinary main pushes and pull requests never deploy. No personal access token or additional secret is needed after Pages is configured. The deployment environment may require maintainer approval if repository rules specify it. A successful build alone is not confirmation of publication.
 
 For a different hosting path, set VITEPRESS_BASE to the required leading/trailing-slash path, then build and deploy to that host. The default targets the GitHub Pages project URL; netxpert.ch hosting is not changed by this setup.
 

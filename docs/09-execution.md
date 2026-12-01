@@ -8,9 +8,23 @@
 
 The Observable expression is the description. Calling subscribe establishes a connection and invokes the computation's subscription logic. Each unshared cold execution has its own operator state; shared consumers may join an existing upstream execution.
 
+### Production belongs to execution semantics
+
+Description constructs a blueprint. Execution evaluates it. Production is the generation of signals within or at the boundary of that evaluation, not an additional construction phase. An owned cold producer (for example, interval) is activated by the upstream subscription; an independent producer (for example, browser events) can already be active, and the execution attaches to its signals.
+
+| Execution responsibility | Meaning |
+|---|---|
+| Production / acquisition | Generate owned source signals or receive external signals |
+| Transformation | Evaluate projections, predicates and reducers |
+| Coordination | Relate signals and manage inner executions |
+| Temporal evaluation | Apply timing policies through sources and schedulers |
+
+Production is therefore a constituent aspect of execution semantics. This does not mean an Observable subscription starts or owns every external producer. Distribution and connection policies still determine sharing and lifetime.
+
 ```mermaid
 flowchart LR
   D["Expression"] -->|subscribe| E["Running evaluation"]
+  E --> P["Owned production / external input"]
   E --> S["Operator state"]
   E --> I["Inner executions"]
   E --> O["Observer signals"]

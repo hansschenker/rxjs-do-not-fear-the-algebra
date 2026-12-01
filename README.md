@@ -27,13 +27,13 @@ npm run docs:dev
 
 > Abstract Algebra teaches us how to recognize structures. Functional Programming teaches us how to compose them. RxJS teaches us how to bring those compositions to life over time.
 
-The curriculum has three parts and nine chapters. Part I introduces Algebra; Part II studies the four responsibilities of the Machine; Part III synthesizes operator families, time and a practical capstone.
+The curriculum has three parts and nine chapters. Part I introduces Algebra; Part II studies the Observable blueprint and the Machine's runtime responsibilities; Part III synthesizes operator families, time and a practical capstone.
 
 | Chapter | Part | Lesson |
 |---|---|---|
 | 1 | The Algebra | [What is an Algebra?](docs/00-abstract-algebra.md) |
 | 2 | The Algebra | [The Algebra of Composition](docs/11-composition.md) |
-| 3 | The Machine | [Production — The Observable](docs/07-production.md) |
+| 3 | The Machine | [Description — The Observable](docs/07-production.md) |
 | 4 | The Machine | [Connection — The Subscription](docs/08-connection.md) |
 | 5 | The Machine | [Execution — The Running Computation](docs/09-execution.md) |
 | 6 | The Machine | [Distribution — The Subject](docs/10-distribution.md) |
@@ -51,7 +51,7 @@ This is the primary learning order. Existing document filenames and foundation c
 
 > The Observable describes. The subscribe operation activates. The Subscription manages. The Subject distributes. The Observer consumes.
 
-Production and Distribution are distinct: on-demand versus independent production is not the same distinction as unicast versus multicast distribution. A Subject is the fundamental multicast mechanism, not a required component of ordinary unicast execution.
+Description is the initial construction phase: an Observable pipeline is the blueprint. Execution evaluates that blueprint, including owned source production or acquisition of externally produced signals. Production and Distribution are distinct: on-demand versus independent production is not the same distinction as unicast versus multicast distribution. A Subject is the fundamental multicast mechanism, not a required component of ordinary unicast execution.
 
 **The Algebra describes. The Machine executes.**
 

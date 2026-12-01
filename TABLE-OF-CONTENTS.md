@@ -27,10 +27,10 @@ The [master syllabus](SYLLABUS.md) defines the official learning order. File pre
 
 ## Part II — The Machine
 
-### 3. [Production — The Observable](docs/07-production.md)
+### 3. [Description — The Observable](docs/07-production.md)
 
-- 3.1 Description, producer and execution
-- 3.2 Production versus distribution
+- 3.1 Pipeline blueprint: construction before evaluation
+- 3.2 Describing production versus distribution policies
 - 3.3 Value cardinality and timed histories
 - 3.4 Source constructors and the sequence interface
 - 3.5 Construction and activation
@@ -51,7 +51,7 @@ The [master syllabus](SYLLABUS.md) defines the official learning order. File pre
 
 ### 5. [Execution — The Running Computation](docs/09-execution.md)
 
-- 5.1 Activation and evaluation
+- 5.1 Activation, evaluation and owned or external production
 - 5.2 Concurrency versus parallelism
 - 5.3 State transition and four action policies
 - 5.4 One source, four executions laboratory

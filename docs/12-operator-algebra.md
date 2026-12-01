@@ -17,7 +17,7 @@ See [Essentials reference](../reference/essentials.md). This is a conceptual cor
 
 ## 2. Discover structure, rather than memorize names
 
-We have three complementary perspectives: composition (what expression is constructed), runtime (Production, Connection, Execution, Distribution and Consumption), and observable behavior (Value, Time and Execution).
+We have three complementary perspectives: composition (Description: what expression is constructed), runtime (Connection, Execution including production, Distribution and Consumption), and observable behavior (Value, Time and Execution).
 
 ```mermaid
 flowchart LR
