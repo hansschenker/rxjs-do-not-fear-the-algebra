@@ -77,6 +77,14 @@ map(f) ▷ map(g) ≡ map(g ∘ f)
 
 For pure, total unary functions and the stated value-sequence/terminal equivalence, this is the map fusion law. Indexed projections, side effects, exceptions, time-dependent reads, reentrancy and observable instrumentation require separate reasoning. The type alone never proves a law.
 
+### Scope of the algebraic formalization
+
+This formalization treats operators as mathematical functions on Observable descriptions. It does not claim that every arbitrary, side-effectful JavaScript function obeys these laws under every possible observation. Also, JavaScript's `===` and `!==` compare function references, not semantic equivalence.
+
+For a fixed value type T, the carrier of type-preserving transformations T* → T*, closed under composition, forms a monoid in the mathematical model. It is not generally a group: for example, filter can discard values that no downstream inverse can reconstruct. The invertible transformations of a fixed type form a group under composition, with equality interpreted at the stated semantic level. Compatible transformations between different Observable types give us a categorical model of composition.
+
+The [eight-step algebraic learning progression](../SYLLABUS.md#algebraic-learning-progression) places this distinction between groups, monoids and categories in our broader journey from clock arithmetic to reactive execution policies.
+
 ## 5. Construct an expression, then evaluate it
 
 ```mermaid

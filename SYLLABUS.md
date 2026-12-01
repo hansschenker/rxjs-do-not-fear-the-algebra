@@ -57,6 +57,29 @@ flowchart TD
 
 Use the [detailed table of contents](TABLE-OF-CONTENTS.md) for section-level navigation. The chapter numbers above specify learning order; document filenames retain legacy numbering so existing links remain valid.
 
+## Algebraic learning progression
+
+The companion video [Socratica — Group Definition](https://www.youtube.com/watch?v=g7L_r6zw4-c&list=PLi01XoE8jYoi3SgnnGorR_XOW3IcK-TP6&index=2) introduces groups through modular clock arithmetic, triangle symmetries and integer addition. It fits particularly well into the opening chapters of **RxJS — Do not fear the Algebra**.
+
+It allows us to follow a natural learning progression:
+
+| Step | Concept | RxJS application |
+|---:|---|---|
+| 1 | Clock arithmetic | A playful introduction to Algebra |
+| 2 | Group | Elements, operations and laws |
+| 3 | Monoid | Operator composition |
+| 4 | Category | Type-compatible pipelines |
+| 5 | Functor | `map` |
+| 6 | Applicative | Combining independent computations |
+| 7 | Monad | Dependent computations and flattening |
+| 8 | Time and concurrency | Reactive execution policies |
+
+These eight steps are a conceptual learning thread through the existing nine-chapter curriculum, not a replacement for its chapter numbers or its three-part organization. The clock and group appear in [Chapter 1](docs/00-abstract-algebra.md); monoids, categories and mapping in [Chapter 2](docs/11-composition.md); combining and flattening in [Chapter 7](docs/12-operator-algebra.md); and time and concurrency across [Chapter 5](docs/09-execution.md) and [Chapter 8](docs/13-time-and-coordination.md).
+
+The functor, applicative and monad entries are study topics: each requires an explicit choice of operations, semantic equivalence and laws. Not every RxJS combination or flattening policy is automatically a lawful applicative or monadic operation.
+
+The progression is a bridge from recognizing algebraic structures to composing reactive computations and understanding how they are evaluated over time. Our [scope of formalization](docs/11-composition.md#scope-of-the-algebraic-formalization) distinguishes mathematical equality from JavaScript reference equality and runtime observations.
+
 ## Part I — The Algebra
 
 **Chapters 1–2.** Begin with a playful interactive Arithmetic Clock, transfer modular addition to the five-concept RxJS Dataflow Clock, and explore its rhythm and adjustable timing. Then introduce the formal Clock Algebra and abstract structures. Extend elements from scalar values to functions and typed Observable descriptions. Learn closure, associativity, identity, noncommutativity and the limits of inverse operations.
