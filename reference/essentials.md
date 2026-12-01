@@ -4,12 +4,12 @@
 
 | Operation | Cω-inspired type | Intention | RxJS representatives |
 |---|---|---|---|
-| pure | T! → T* | Introduce a value | of |
-| map | (T! → R!) → (T* → R*) | Transform | map |
-| combine | A* × B* → (A × B)* | Coordinate | combineLatest, zip, forkJoin, withLatestFrom |
-| flatten | (T*)* → T* | Organize nested descriptions | mergeAll, concatAll, switchAll, exhaustAll |
-| bind | (T! → R*) → (T* → R*) | Compose | mergeMap, concatMap, switchMap, exhaustMap |
-| share | T*_(1:1) → T*_(1:N) | Distribute execution | share, shareReplay |
+| pure | `T! → T*` | Introduce a value | of |
+| map | `(T! → R!) → (T* → R*)` | Transform | map |
+| combine | `A* × B* → (A × B)*` | Coordinate | combineLatest, zip, forkJoin, withLatestFrom |
+| flatten | `(T*)* → T*` | Organize nested descriptions | mergeAll, concatAll, switchAll, exhaustAll |
+| bind | `(T! → R*) → (T* → R*)` | Compose | mergeMap, concatMap, switchMap, exhaustMap |
+| share | `T*_(1:1) → T*_(1:N)` | Distribute execution | share, shareReplay |
 
 These are six conceptual operations, not a proven complete or minimal generating set. Representative operators differ in time, admission, termination and execution. In particular, the structural type of share is T* → T*; the subscript adds a distribution annotation, not a TypeScript restriction.
 
@@ -42,10 +42,10 @@ Selection, state, temporal control, lifetime and observation are essential to ac
 
 | Operation | Simplified type |
 |---|---|
-| filter | (T! → Boolean) → (T* → T*) |
-| scan (seeded) | ((S × T → S) × S!) → (T* → S*) |
-| take | Count → (T* → T*) |
-| delay | Duration → (T* → T*) |
+| filter | `(T! → Boolean) → (T* → T*)` |
+| scan (seeded) | `((S × T → S) × S!) → (T* → S*)` |
+| take | `Count → (T* → T*)` |
+| delay | `Duration → (T* → T*)` |
 
 The latter signatures omit scheduler configuration and overloads.
 

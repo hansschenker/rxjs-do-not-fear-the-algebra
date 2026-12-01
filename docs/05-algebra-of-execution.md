@@ -98,7 +98,7 @@ Irregular    -A-----B--------C-|
 
 The synchronous group denotes ordered delivery in the same execution turn, not necessarily identical physical timestamps. The other timings are schematic.
 
-All three executions can have type Observable<string>. The type alone does not tell us whether values arrive synchronously, every second or at unpredictable intervals.
+All three executions can have type `Observable<string>`. The type alone does not tell us whether values arrive synchronously, every second or at unpredictable intervals.
 
 | Abstraction | Representation |
 |---|---|
@@ -347,8 +347,8 @@ The consumer still controls demand, but waiting for the next value suspends the 
 | Pull | Iterable / Iterator | AsyncIterable / AsyncIterator |
 | Push | Observable (of, from array) | Observable (interval, fromEvent) |
 
-- Synchronous pull: ask for a value; receive it before the call returns. Unit → Result<T>.
-- Asynchronous pull: request a value and asynchronously await availability. Unit → Future<Result<T>>.
+- Synchronous pull: ask for a value; receive it before the call returns. Unit → `Result<T>`.
+- Asynchronous pull: request a value and asynchronously await availability. Unit → `Future<Result<T>>`.
 - Synchronous push: producer delivers values in the current execution. T → Unit.
 - Asynchronous push: producer delivers values across asynchronous boundaries through the same observer interface. T → Unit.
 
@@ -693,7 +693,7 @@ The computation can retain temporal semantics without waiting for the passage of
 
 ## 17. Meijer's open question about concurrency
 
-Meijer closes the passage by asking how the mathematical derivation of IObservable<T> dictates the essential role of concurrency. He also expresses the hope for a similarly elegant discovery of IScheduler.
+Meijer closes the passage by asking how the mathematical derivation of `IObservable<T>` dictates the essential role of concurrency. He also expresses the hope for a similarly elegant discovery of IScheduler.
 
 The Iterator–Observer duality explains the reversed direction of control, explicit value and terminal signals, and the corresponding lifecycle structure. It does not uniquely determine an execution organization.
 

@@ -41,7 +41,7 @@ Cω-inspired notation describes the shape of values:
 | T* | Zero or more values, potentially infinite |
 | (T*)* | A sequence whose values are themselves Observable descriptions |
 
-The markers describe intended value cardinality, not a guarantee that an Observable will successfully terminate or emit despite error or cancellation. Observable<T> alone does not enforce one-value or optional cardinalities.
+The markers describe intended value cardinality, not a guarantee that an Observable will successfully terminate or emit despite error or cancellation. `Observable<T>` alone does not enforce one-value or optional cardinalities.
 
 A value history can be represented as an ordered list of (time, value) pairs. The complete behavior also needs terminal signals, connections and execution identities. Distinct signals can have the same time; their order still matters.
 

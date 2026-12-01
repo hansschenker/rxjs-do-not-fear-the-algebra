@@ -10,6 +10,17 @@ An educational endeavour by Hans Schenker, developed with the help of **OpenAI G
 
 The goal is not to memorize a library of operators. It is to learn an algebra with which reactive computations can be constructed, understood, executed and verified.
 
+## Course platform
+
+**Intended course website:** [https://hansschenker.github.io/rxjs-do-not-fear-the-algebra/](https://hansschenker.github.io/rxjs-do-not-fear-the-algebra/)
+
+The repository is the course source, presented as a VitePress site with a three-part sidebar, local search, mathematical notation and Mermaid diagrams. See [platform setup and deployment](PLATFORM.md) and [build/deployment status](https://github.com/hansschenker/rxjs-do-not-fear-the-algebra/actions/workflows/course-pages.yml). The public address becomes active after a successful Pages deployment.
+
+```bash
+npm install
+npm run docs:dev
+```
+
 ## Start here — the official course
 
 **[Master syllabus](SYLLABUS.md) · [Detailed table of contents](TABLE-OF-CONTENTS.md) · [Reference annexes](reference/README.md)**
@@ -48,12 +59,12 @@ Production and Distribution are distinct: on-demand versus independent productio
 
 | Operation | Cω-inspired signature | Intention |
 |---|---|---|
-| pure | T! → T* | Introduce |
-| map | (T! → R!) → (T* → R*) | Transform |
-| combine | A* × B* → (A × B)* | Coordinate |
-| flatten | (T*)* → T* | Flatten |
-| bind | (T! → R*) → (T* → R*) | Compose |
-| share | T*_(1:1) → T*_(1:N) | Distribute |
+| pure | `T! → T*` | Introduce |
+| map | `(T! → R!) → (T* → R*)` | Transform |
+| combine | `A* × B* → (A × B)*` | Coordinate |
+| flatten | `(T*)* → T*` | Flatten |
+| bind | `(T! → R*) → (T* → R*)` | Compose |
+| share | `T*_(1:1) → T*_(1:N)` | Distribute |
 
 Here 1:1 and 1:N describe execution distribution, not cold/hot production. These six operations form a conceptual core, not a proven complete minimal algebra.
 

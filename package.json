@@ -1,0 +1,23 @@
+{
+  "name": "rxjs-do-not-fear-the-algebra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RxJS course platform — with the help of GPT-6.2 Astra",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev .",
+    "docs:check": "node scripts/check-content.mjs",
+    "docs:build": "npm run docs:check && vitepress build . && node scripts/check-build.mjs",
+    "docs:preview": "vitepress preview ."
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4",
+    "vitepress-plugin-mermaid": "2.0.17",
+    "mermaid": "11.17.2",
+    "markdown-it-mathjax3": "4.3.2",
+    "rxjs": "7.8.2"
+  }
+}

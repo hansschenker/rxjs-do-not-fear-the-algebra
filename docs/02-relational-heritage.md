@@ -6,7 +6,7 @@ Relational algebra describes queries as operations on relations producing relati
 
 LINQ integrates typed, composable query operations into .NET programming languages. Instead of writing query strings for every data operation, developers can express selections, projections and joins as typed language expressions. LINQ supports both in-memory enumeration and query providers that translate expression trees into other languages such as SQL.
 
-Rx.NET extends the query-operator approach from pull-based IEnumerable<T> to push-based IObservable<T>. RxJS carries this tradition to JavaScript, with a protocol and operators for observable sequences. The progression is conceptual, not a complete account of the history of every RxJS operator.
+Rx.NET extends the query-operator approach from pull-based `IEnumerable<T>` to push-based `IObservable<T>`. RxJS carries this tradition to JavaScript, with a protocol and operators for observable sequences. The progression is conceptual, not a complete account of the history of every RxJS operator.
 
 ```mermaid
 flowchart TD

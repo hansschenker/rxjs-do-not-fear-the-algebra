@@ -6,19 +6,19 @@ This is the course's compact teaching notation, inspired by sequence cardinality
 
 | Notation | Meaning |
 |---|---|
-| T! | Exactly one value in the intended value contract |
-| T? | Zero or one |
-| T* | Zero or more, potentially infinite |
+| `T!` | Exactly one value in the intended value contract |
+| `T?` | Zero or one |
+| `T*` | Zero or more, potentially infinite |
 | [T] | Finite array of T |
 | [T]* | Observable of arrays |
-| (T*)* | Observable of Observables |
-| A* × B* | Two separately supplied Observable descriptions |
+| `(T*)*` | Observable of Observables |
+| `A* × B*` | Two separately supplied Observable descriptions |
 | (A × B)* | Observable of pairs |
 | A + B | Tagged alternative / sum type |
-| T! → R! | Unary value projection |
-| T! → R* | Projection into a reactive computation description |
+| `T! → R!` | Unary value projection |
+| `T! → R*` | Projection into a reactive computation description |
 
-Cardinality is a specification of intended next values, not a guarantee of emission or successful completion under errors and cancellation. A TypeScript Observable<T> does not encode cardinality.
+Cardinality is a specification of intended next values, not a guarantee of emission or successful completion under errors and cancellation. A TypeScript `Observable<T>` does not encode cardinality.
 
 ## Read the operator signature
 

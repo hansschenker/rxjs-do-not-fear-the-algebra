@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">RxJS Algebra Watch</title>
+  <desc id="desc">A pink and violet clock face with the six essential reactive operations arranged around its center.</desc>
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ed439b"/>
+      <stop offset=".55" stop-color="#c21875"/>
+      <stop offset="1" stop-color="#7545bf"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="188" fill="#fff" stroke="url(#ring)" stroke-width="8"/>
+  <circle cx="200" cy="200" r="174" fill="#fdf2f8" stroke="#f0c0da" stroke-width="1"/>
+  <path d="M200.00 42.00L200.00 32.00" stroke="#c21875" stroke-width="5" stroke-linecap="round"/>
+  <path d="M279.00 63.17L284.00 54.51" stroke="#c21875" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M336.83 121.00L345.49 116.00" stroke="#c21875" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M358.00 200.00L368.00 200.00" stroke="#c21875" stroke-width="5" stroke-linecap="round"/>
+  <path d="M336.83 279.00L345.49 284.00" stroke="#c21875" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M279.00 336.83L284.00 345.49" stroke="#c21875" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M200.00 358.00L200.00 368.00" stroke="#c21875" stroke-width="5" stroke-linecap="round"/>
+  <path d="M121.00 336.83L116.00 345.49" stroke="#c21875" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M63.17 279.00L54.51 284.00" stroke="#c21875" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M42.00 200.00L32.00 200.00" stroke="#c21875" stroke-width="5" stroke-linecap="round"/>
+  <path d="M63.17 121.00L54.51 116.00" stroke="#c21875" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M121.00 63.17L116.00 54.51" stroke="#c21875" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="111" fill="none" stroke="#df9cc4" stroke-width="1.5" stroke-dasharray="4 7"/>
+  <g transform="translate(200.00 70.00)"><rect x="-39" y="-13" width="78" height="26" rx="13" fill="#fff" stroke="#dca1c9"/><text y="4" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="650" fill="#8d185e">pure</text></g>
+  <g transform="translate(312.58 135.00)"><rect x="-39" y="-13" width="78" height="26" rx="13" fill="#fff" stroke="#dca1c9"/><text y="4" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="650" fill="#8d185e">map</text></g>
+  <g transform="translate(312.58 265.00)"><rect x="-39" y="-13" width="78" height="26" rx="13" fill="#fff" stroke="#dca1c9"/><text y="4" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="650" fill="#8d185e">combine</text></g>
+  <g transform="translate(200.00 330.00)"><rect x="-39" y="-13" width="78" height="26" rx="13" fill="#fff" stroke="#dca1c9"/><text y="4" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="650" fill="#8d185e">flatten</text></g>
+  <g transform="translate(87.42 265.00)"><rect x="-39" y="-13" width="78" height="26" rx="13" fill="#fff" stroke="#dca1c9"/><text y="4" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="650" fill="#8d185e">bind</text></g>
+  <g transform="translate(87.42 135.00)"><rect x="-39" y="-13" width="78" height="26" rx="13" fill="#fff" stroke="#dca1c9"/><text y="4" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="650" fill="#8d185e">share</text></g>
+  <path d="M200 200V111M200 200L268 247" stroke="url(#ring)" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <circle cx="200" cy="200" r="10" fill="#c21875"/>
+  <text x="200" y="234" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="750" fill="#571a69">RxJS</text>
+  <text x="200" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" letter-spacing="1.7" fill="#8d185e">ALGEBRA WATCH</text>
+</svg>
