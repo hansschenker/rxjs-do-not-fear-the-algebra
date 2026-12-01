@@ -10,6 +10,31 @@ An educational endeavour by Hans Schenker, developed with the help of **OpenAI G
 
 The goal is not to memorize a library of operators. It is to learn an algebra with which reactive computations can be constructed, understood, executed and verified.
 
+## Start here — What is an Algebra?
+
+[Chapter 00 — What is an Algebra?](docs/00-abstract-algebra.md) starts with Abstract Algebra itself: elements, operations and laws; our twelve-hour Algebra Watch; closure, associativity, identity, inverses and commutativity; monoids and groups; and the transition from abstract structures to programmable expressions.
+
+[The RxJS Dataflow Machine and Essentials](docs/06-dataflow-machine-and-essentials.md) then connects those ideas to reactive computation.
+
+> The Observable describes. The subscribe operation activates. The Subscription manages. The Subject distributes. The Observer consumes.
+
+Production and Distribution are distinct: on-demand versus independent production is not the same distinction as unicast versus multicast distribution. A Subject is the fundamental multicast mechanism, not a required component of ordinary unicast execution.
+
+**The Algebra describes. The Machine executes.**
+
+## The six RxJS Essentials
+
+| Operation | Cω-inspired signature | Intention |
+|---|---|---|
+| pure | T! → T* | Introduce |
+| map | (T! → R!) → (T* → R*) | Transform |
+| combine | A* × B* → (A × B)* | Coordinate |
+| flatten | (T*)* → T* | Flatten |
+| bind | (T! → R*) → (T* → R*) | Compose |
+| share | T*_(1:1) → T*_(1:N) | Distribute |
+
+Here 1:1 and 1:N describe execution distribution, not cold/hot production. These six operations form a conceptual core, not a proven complete minimal algebra.
+
 ## The five-stage Teaching and Learning Plan
 
 | Stage | Activity | Capability |
@@ -93,22 +118,29 @@ The pipeline composes value transformation, timing and execution policies. It do
 
 ## Course foundations
 
+- [00 — What is an Algebra?](docs/00-abstract-algebra.md): the new starting point in Abstract Algebra, with the clock example, laws and the bridge to composition.
 - [01 — Do not fear the Algebra](docs/01-algebra.md): building blocks, operations, rules and the expression/evaluation distinction.
 - [02 — From Relational Algebra to RxJS](docs/02-relational-heritage.md): LINQ heritage and the relational operator correspondences.
 - [03 — Value, Time and Execution](docs/03-three-algebras.md): three dimensions of reactive computation.
 - [04 — Teaching and Learning Plan](docs/04-teaching-plan.md): five stages, lesson method and exercises.
 - [05 — The Algebra of Execution](docs/05-algebra-of-execution.md): Meijer's analysis of time, pull–push duality, concurrency, schedulers and virtual execution (22 sections).
+- [06 — From Abstract Algebra to the RxJS Dataflow Machine](docs/06-dataflow-machine-and-essentials.md): five sentences, Production vs Distribution, six Essentials, composition laws and execution equivalence.
 - [Contributors and attribution](CONTRIBUTORS.md).
 
-## Initial sessions
+## Revised introductory learning sequence
 
-| Session | Theme | Outcome |
+| Lesson | Theme | Learning outcome |
 |---|---|---|
-| 1 | Programming with Algebra | Understand building blocks, operations, laws, expression construction and evaluation |
-| 2 | From Algebra to Time | Understand FRP, Behaviors, Events and temporal relationships |
-| 3 | From Time to Reactive Execution | Understand subscription, scheduling, flattening, cancellation and sharing |
+| 1 | What is an Algebra? | Elements, operations, laws, the clock group and shared abstract structures |
+| 2 | The Algebra of Composition | Function composition, identity, associativity, expression construction and evaluation |
+| 3 | The RxJS Dataflow Machine | Production, Connection, Execution, Distribution and Consumption |
+| 4 | RxJS Essentials | Pure, map, combine, flatten, bind and share; Cω-inspired signatures |
+| 5 | Discovering the Operator Algebra | Composition, decomposition, specialization, coordination and operator families |
+| 6 | Adding Time | FRP Behaviors, Events, time-value pairs and temporal relationships |
+| 7 | Adding Execution Policies | Concurrency, admission, cancellation, scheduling, sharing and lifetime |
+| 8 | Constructing and Evaluating Reactive Expressions | Build, connect and verify a practical domain dataflow |
 
-The five-stage plan is the curriculum framework, not a restriction to five lessons. The three initial sessions introduce its conceptual foundations; later lessons deepen each stage.
+See [the detailed teaching plan](docs/04-teaching-plan.md) for chapter mappings and learning activities. The five stages remain the general teaching framework; the eight lessons expand the original three introductory sessions (Algebra → Time → Execution).
 
 ## Contributors
 
@@ -123,4 +155,4 @@ See [CONTRIBUTORS.md](CONTRIBUTORS.md) for contribution details.
 
 The environment may be unpredictable. The rules governing our reaction to it can be specified and verified.
 
-_Initial course foundation — 29 November 2026. Examples target RxJS 7.8.x and TypeScript. The course is a living educational project._
+_Initial course foundation — 29 November 2026; Abstract Algebra introduction and curriculum revision — 1 December 2026. Examples target RxJS 7.8.x and TypeScript. The course is a living educational project._

@@ -4,9 +4,15 @@
 
 Learn reactive programming from the perspective of an algebra. Replace memorization of approximately one hundred operators with comprehension of the building blocks, behavioural rules, compositional patterns and execution policies.
 
+## Start with Abstract Algebra
+
+The introductory journey begins with the anatomy of an algebra: elements, operations and laws. Use the Clock Algebra to make the abstract concrete, then transfer associativity, identity and typed composition to programming. The [new opening chapter](00-abstract-algebra.md) provides the full lesson, exercises and diagrams.
+
+Keep the five stages below as a reusable learning method rather than interpreting them as five separate lessons.
+
 ## Stage 1 — Learn the building blocks
 
-**Vocabulary:** Recognize Observable descriptions, values, signals, observers, subscriptions, schedulers and user functions. Distinguish cold, on-demand execution from explicitly shared or already-live sources. Identify value histories and terminal/lifecycle events.
+**Vocabulary:** Recognize Observable descriptions, values, signals, observers, subscriptions, schedulers and user functions. Distinguish on-demand and independent production from individual and shared distribution. Use the five foundational players (Observable, subscribe, Subscription, Subject and Observer), and separate Production, Distribution, Connection, Execution and Consumption. See [Dataflow Machine and Essentials](06-dataflow-machine-and-essentials.md). Identify value histories and terminal/lifecycle events.
 
 Learning activity: given an Observable example, label its source, payload type, subscription and sink. Explain what exists at construction time and what occurs upon connection.
 
@@ -14,7 +20,7 @@ Outcome: describe the vocabulary without confusing an Observable with an executi
 
 ## Stage 2 — Understand the operations
 
-**Semantics:** Organize operators by Value, Time and Execution dimensions. Introduce selection, projection, folding, grouping, temporal selection, timing windows, scheduling, concurrency and sharing.
+**Semantics:** Organize operators by Value, Time and Execution dimensions. Start with pure, map, combine, flatten, bind and share as six conceptual essentials, then introduce selection, projection, folding, grouping, temporal selection, timing windows, scheduling, concurrency and sharing.
 
 Learning activity: group related operations and compare their type signatures and behavioural differences.
 
@@ -85,15 +91,31 @@ Every lesson should use the same progression:
 
 A concise operator overview card should open an operator lesson: behaviour family, input type → operator block → output type, followed by a one-sentence intention.
 
-## First three sessions
+## Revised introductory learning sequence
 
-| Session | Topic | Learning goal |
+| Lesson | Theme | Learning outcome |
 |---|---|---|
-| 1 | Programming with Algebra | Parts, operations, rules, expressions, evaluation; relational query heritage |
-| 2 | From Algebra to Time | FRP Behaviors and Events, time-value pairs, temporal relationships |
-| 3 | From Time to Reactive Execution | Observable protocol, subscriptions, flattening policies, cancellation, scheduling, sharing |
+| 1 | What is an Algebra? | Elements, operations, laws, the clock group and shared abstract structures |
+| 2 | The Algebra of Composition | Function composition, identity, associativity, expression construction and evaluation |
+| 3 | The RxJS Dataflow Machine | Production, Connection, Execution, Distribution and Consumption |
+| 4 | RxJS Essentials | Pure, map, combine, flatten, bind and share; Cω-inspired signatures |
+| 5 | Discovering the Operator Algebra | Composition, decomposition, specialization, coordination and operator families |
+| 6 | Adding Time | FRP Behaviors, Events, time-value pairs and temporal relationships |
+| 7 | Adding Execution Policies | Concurrency, admission, cancellation, scheduling, sharing and lifetime |
+| 8 | Constructing and Evaluating Reactive Expressions | Build, connect and verify a practical domain dataflow |
 
-These are introductory sessions. The five stages govern the broader curriculum; individual sessions may revisit stages.
+The eight lessons expand the original three-session progression (Algebra → Time → Execution). The five stages govern the broader curriculum; each lesson can revisit the stages through Intuition → Specification → Verification.
+
+| Lesson | Reading | Activity |
+|---|---|---|
+| 1 | [00 — Abstract Algebra](00-abstract-algebra.md) | Evaluate clock expressions, explain closure and identify laws |
+| 2 | [00](00-abstract-algebra.md), [01](01-algebra.md) | Compose endofunctions, compare grouping and order, draw an expression tree |
+| 3 | [06 — Dataflow Machine](06-dataflow-machine-and-essentials.md#2-rxjs-in-five-sentences) | Label the five players; distinguish production, distribution and connection |
+| 4 | [06 — Essentials](06-dataflow-machine-and-essentials.md#4-rxjs-essentials--six-compositional-operations), [02 — Relational heritage](02-relational-heritage.md) | Read the six type signatures and group concrete RxJS operators |
+| 5 | [06 — Decomposition](06-dataflow-machine-and-essentials.md#5-operator-decomposition--from-parts-to-families) | Compare map + flatten with fused mapping; derive concat from merge |
+| 6 | [03 — Three dimensions](03-three-algebras.md), [05 — Execution](05-algebra-of-execution.md) | Compare identical values with different times and temporal relationships |
+| 7 | [05 — Execution](05-algebra-of-execution.md), [06 — Dataflow Machine](06-dataflow-machine-and-essentials.md) | Compare subscription lifetimes, sharing and cancellation policies |
+| 8 | [01](01-algebra.md), [03](03-three-algebras.md), [06](06-dataflow-machine-and-essentials.md) | Design a live search pipeline, predict traces and verify with virtual time |
 
 ## Course assessment
 

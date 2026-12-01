@@ -2,7 +2,7 @@
 
 > Algebra is a collection of building blocks, composable operations and well-defined rules governing their behaviour.
 
-We use this definition as the intuitive entry point to the course. In mathematics an algebraic structure is specified through carriers (possibly multiple sorts), operations on them and laws or equations. In this course, we also study operational rules: how a reactive expression behaves as signals arrive.
+Read [00 — What is an Algebra?](00-abstract-algebra.md) first for the Abstract Algebra foundation, the Clock Algebra and the laws of composition. We use this definition as the intuitive bridge to reactive programming. In mathematics an algebraic structure is specified through carriers (possibly multiple sorts), operations on them and laws or equations. In this course, we also study operational rules: how a reactive expression behaves as signals arrive.
 
 ## 1. Parts, operations and rules
 
@@ -113,4 +113,4 @@ Our lesson method is Intuition → Specification → Verification. The learner f
 
 For the example above the source sequence [1,2,3,4] yields [20,40] and completion. Change the predicate, the projection or both and predict the new result before running it.
 
-Next: [Relational heritage](02-relational-heritage.md).
+Next: [The RxJS Dataflow Machine and Essentials](06-dataflow-machine-and-essentials.md), then [Relational heritage](02-relational-heritage.md).
