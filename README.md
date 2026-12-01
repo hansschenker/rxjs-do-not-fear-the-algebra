@@ -10,6 +10,28 @@ An educational endeavour by Hans Schenker, developed with the help of **OpenAI G
 
 The goal is not to memorize a library of operators. It is to learn an algebra with which reactive computations can be constructed, understood, executed and verified.
 
+## Start here — the official course
+
+**[Master syllabus](SYLLABUS.md) · [Detailed table of contents](TABLE-OF-CONTENTS.md) · [Reference annexes](reference/README.md)**
+
+> Abstract Algebra teaches us how to recognize structures. Functional Programming teaches us how to compose them. RxJS teaches us how to bring those compositions to life over time.
+
+The curriculum has three parts and nine chapters. Part I introduces Algebra; Part II studies the four responsibilities of the Machine; Part III synthesizes operator families, time and a practical capstone.
+
+| Chapter | Part | Lesson |
+|---|---|---|
+| 1 | The Algebra | [What is an Algebra?](docs/00-abstract-algebra.md) |
+| 2 | The Algebra | [The Algebra of Composition](docs/11-composition.md) |
+| 3 | The Machine | [Production — The Observable](docs/07-production.md) |
+| 4 | The Machine | [Connection — The Subscription](docs/08-connection.md) |
+| 5 | The Machine | [Execution — The Running Computation](docs/09-execution.md) |
+| 6 | The Machine | [Distribution — The Subject](docs/10-distribution.md) |
+| 7 | The Synthesis | [The Operator Algebra](docs/12-operator-algebra.md) |
+| 8 | The Synthesis | [Adding Time and Coordination](docs/13-time-and-coordination.md) |
+| 9 | The Synthesis | [Constructing and Evaluating Reactive Expressions](docs/14-capstone.md) |
+
+This is the primary learning order. Existing document filenames and foundation chapters remain stable. The five-stage method below applies across the entire course.
+
 ## Start here — What is an Algebra?
 
 [Chapter 00 — What is an Algebra?](docs/00-abstract-algebra.md) starts with Abstract Algebra itself: elements, operations and laws; our twelve-hour Algebra Watch; closure, associativity, identity, inverses and commutativity; monoids and groups; and the transition from abstract structures to programmable expressions.
@@ -127,20 +149,11 @@ The pipeline composes value transformation, timing and execution policies. It do
 - [06 — From Abstract Algebra to the RxJS Dataflow Machine](docs/06-dataflow-machine-and-essentials.md): five sentences, Production vs Distribution, six Essentials, composition laws and execution equivalence.
 - [Contributors and attribution](CONTRIBUTORS.md).
 
-## Revised introductory learning sequence
+## Learning path and reference material
 
-| Lesson | Theme | Learning outcome |
-|---|---|---|
-| 1 | What is an Algebra? | Elements, operations, laws, the clock group and shared abstract structures |
-| 2 | The Algebra of Composition | Function composition, identity, associativity, expression construction and evaluation |
-| 3 | The RxJS Dataflow Machine | Production, Connection, Execution, Distribution and Consumption |
-| 4 | RxJS Essentials | Pure, map, combine, flatten, bind and share; Cω-inspired signatures |
-| 5 | Discovering the Operator Algebra | Composition, decomposition, specialization, coordination and operator families |
-| 6 | Adding Time | FRP Behaviors, Events, time-value pairs and temporal relationships |
-| 7 | Adding Execution Policies | Concurrency, admission, cancellation, scheduling, sharing and lifetime |
-| 8 | Constructing and Evaluating Reactive Expressions | Build, connect and verify a practical domain dataflow |
+The previous eight-lesson introduction has been expanded into the three-part, nine-chapter curriculum above. Use the [master syllabus](SYLLABUS.md) for outcomes and assessment, the [table of contents](TABLE-OF-CONTENTS.md) for navigation, and the [teaching plan](docs/04-teaching-plan.md) for the five-stage method.
 
-See [the detailed teaching plan](docs/04-teaching-plan.md) for chapter mappings and learning activities. The five stages remain the general teaching framework; the eight lessons expand the original three introductory sessions (Algebra → Time → Execution).
+The [capstone](docs/14-capstone.md) integrates time, state, domain projection, latest-only execution, shared distribution and connection cleanup in a framework-independent live search. The [seven annexes](reference/README.md) provide compact reference material for later use.
 
 ## Contributors
 
@@ -155,4 +168,4 @@ See [CONTRIBUTORS.md](CONTRIBUTORS.md) for contribution details.
 
 The environment may be unpredictable. The rules governing our reaction to it can be specified and verified.
 
-_Initial course foundation — 29 November 2026; Abstract Algebra introduction and curriculum revision — 1 December 2026. Examples target RxJS 7.8.x and TypeScript. The course is a living educational project._
+_Initial course foundation — 29 November 2026; Abstract Algebra introduction and three-part, nine-chapter curriculum revision — 1 December 2026. Examples target RxJS 7.8.x and TypeScript. The course is a living educational project._

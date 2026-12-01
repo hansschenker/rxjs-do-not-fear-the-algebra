@@ -202,6 +202,6 @@ Check: string concatenation is associative but not commutative; the empty list i
 
 - [Socratica — Abstract Algebra introduction (video supplied by the course initiator)](https://www.youtube.com/watch?v=IP7nW_hKB7I&list=PLi01XoE8jYoi3SgnnGorR_XOW3IcK-TP6&index=1&t=1s). This chapter is an original course lesson, not a transcript or a detailed review of the video.
 
-**Next:** [01 — Do not fear the Algebra](01-algebra.md), then [The RxJS Dataflow Machine and Essentials](06-dataflow-machine-and-essentials.md).
+**Next:** [Chapter 2 — The Algebra of Composition](11-composition.md). Supplementary reading: [01 — Do not fear the Algebra](01-algebra.md) and [Dataflow Machine and Essentials](06-dataflow-machine-and-essentials.md). Return to the [syllabus](../SYLLABUS.md).
 
 Abstract Algebra teaches us to recognize structures. Functional programming teaches us to compose them. RxJS teaches us to bring those compositions to life over time.
