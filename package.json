@@ -10,8 +10,9 @@
   "scripts": {
     "docs:dev": "vitepress dev .",
     "docs:check": "node scripts/check-content.mjs",
-    "docs:build": "npm run docs:check && vitepress build . && node scripts/check-build.mjs",
-    "docs:preview": "vitepress preview ."
+    "docs:build": "npm run docs:check && npm run test:clocks && vitepress build . && node scripts/check-build.mjs",
+    "docs:preview": "vitepress preview .",
+    "test:clocks": "node --test tests/clock-algebra.test.mjs"
   },
   "devDependencies": {
     "vitepress": "1.6.4",

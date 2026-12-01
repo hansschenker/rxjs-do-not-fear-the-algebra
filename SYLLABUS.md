@@ -59,7 +59,7 @@ Use the [detailed table of contents](TABLE-OF-CONTENTS.md) for section-level nav
 
 ## Part I — The Algebra
 
-**Chapters 1–2.** Begin with the Clock Algebra and abstract structures. Extend elements from scalar values to functions and typed Observable descriptions. Learn closure, associativity, identity, noncommutativity and the limits of inverse operations.
+**Chapters 1–2.** Begin with a playful interactive Arithmetic Clock, transfer modular addition to the five-concept RxJS Dataflow Clock, and explore its rhythm and adjustable timing. Then introduce the formal Clock Algebra and abstract structures. Extend elements from scalar values to functions and typed Observable descriptions. Learn closure, associativity, identity, noncommutativity and the limits of inverse operations.
 
 Laboratory: evaluate clock expressions, compare regrouping with reordering, construct a small expression tree and compose two reusable pipeable transformations.
 

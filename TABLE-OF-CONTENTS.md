@@ -6,6 +6,7 @@ The [master syllabus](SYLLABUS.md) defines the official learning order. File pre
 
 ### 1. [What is an Algebra?](docs/00-abstract-algebra.md)
 
+- Opening experiment — Two watches, one idea: arithmetic, abstraction, the five RxJS concepts, rhythm and time
 - 1.1 Elementary algebra versus structural thinking
 - 1.2 Elements, operations and laws
 - 1.3 Clock Algebra and modular arithmetic

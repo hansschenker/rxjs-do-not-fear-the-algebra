@@ -49,6 +49,16 @@ The build job runs independently of Pages settings and validates pull requests. 
 
 For a different hosting path, set VITEPRESS_BASE to the required leading/trailing-slash path, then build and deploy to that host. The default targets the GitHub Pages project URL; netxpert.ch hosting is not changed by this setup.
 
+## Chapter 1 — interactive clock laboratory (Course Validation V01)
+
+Chapter 1 now opens with two interactive clocks. Both use one reusable Vue presentation component (VitePress's presentation layer), pure clock arithmetic in `components/clock-algebra.mjs`, and an explicitly subscribed RxJS rhythm in the Dataflow Clock. The rhythm starts only when requested and stops on pause, mode change or component disposal. No additional package dependencies are required.
+
+```bash
+npm run test:clocks
+```
+
+The tests check both finite clock algebras exhaustively, verify the five named positions and their orientation, and verify the rhythm transition. They run as part of the production build. Browser interaction and accessibility review remain separate validation activities. GitHub's Markdown rendering does not run these components; use the local VitePress course to interact with them.
+
 ## Mathematics and diagrams
 
 Use dollar-delimited inline math and double-dollar display blocks. For example:

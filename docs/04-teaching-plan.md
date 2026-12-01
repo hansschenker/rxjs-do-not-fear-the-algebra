@@ -101,7 +101,7 @@ A concise operator overview card should open an operator lesson: behaviour famil
 
 | Chapter | Reading | Activity |
 |---|---|---|
-| 1 | [Abstract Algebra](00-abstract-algebra.md) | Clock arithmetic, closure and abstract laws |
+| 1 | [Abstract Algebra](00-abstract-algebra.md) | Play with both clocks, discover abstraction and rhythm, vary time, then verify the algebraic laws |
 | 2 | [Composition](11-composition.md) | Regroup and reorder functions; construct an expression |
 | 3 | [Description](07-production.md) | Construct the pipeline blueprint; compare source activation and subscriber traces |
 | 4 | [Connection](08-connection.md) | Draw a subscription graph; verify teardown |

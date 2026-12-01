@@ -1,10 +1,112 @@
 # 00 — What is an Algebra?
 
+<script setup>
+import ClockLab from '../components/ClockLab.vue'
+</script>
+
 *RxJS — Do not fear the Algebra · with the help of GPT-6.2 Astra*
 
 > Algebra is about discovering the simple structures behind complicated things.
 
 Before we introduce RxJS, let us remove the mystery surrounding the word **algebra**. Our purpose is to understand how complex reactive computations can be constructed out of simple constituent parts.
+
+## A playful opening — Two watches, one idea
+
+Forget about mathematical terminology for a moment. Look at a watch. You already know how to use it, and you already know something about algebra without calling it algebra.
+
+### Play with the Arithmetic Clock
+
+Imagine it is 9 o'clock. Five hours later, where will the hand point? Try predicting the answer before changing the two values below.
+
+<ClockLab kind="arithmetic" />
+
+The hand lands at 2, not 14. Try a few more combinations. No matter which two clock positions you choose, the result is always another position on the same clock.
+
+You have just discovered **an algebra**: a collection of elements, an operation and rules.
+
+- The elements are the twelve clock positions.
+- The operation is addition around the clock.
+- The rules tell us which relationships remain true.
+
+For example, adding zero changes nothing; grouping three additions differently does not change the answer. We will give these properties their formal names later in this chapter.
+
+### Discover the abstraction
+
+What if the watch had only five positions instead of twelve? The same idea works. We add the two numbers, then wrap around the dial whenever we reach its size. This is called modular addition.
+
+The familiar watch uses modulo 12. Our new watch uses modulo 5. They are different cyclic groups built by the same general construction.
+
+And what if we replace the five numbers with names? We can give those positions meaning in a completely different domain.
+
+### Meet the RxJS Dataflow Clock
+
+We have chosen five essential concepts for our RxJS course.
+
+| Position | Concept | Think of it as |
+|---:|---|---|
+| 1 | **Description** | The blueprint |
+| 2 | Connection | The relationship |
+| 3 | Execution | The running computation |
+| 4 | Distribution | Delivery of signals |
+| 5 | Consumption | Receiving and using signals |
+
+Description occupies the special twelve-o'clock position because constructing a blueprint is our conceptual starting point. The remaining concepts follow clockwise in five equal sectors.
+
+<ClockLab kind="dataflow" />
+
+Try adding Description (1) and Connection (2). The hand arrives at Execution (3). This is our first memorable illustration:
+
+**Description + Connection → Execution**
+
+Connecting an Observable description activates its evaluation or joins an existing execution. This is an intuitive mnemonic, not a law of RxJS lifecycle operations.
+
+For the clock game, the rule is ordinary addition modulo 5, with zero displayed as 5. The identity position of this mathematical game is therefore Consumption (5), even though Description (1) is drawn at the top. Changing the visual orientation does not change the arithmetic. The named positions inherit the cyclic group's laws through their numeric labels; real RxJS lifecycle operations do not thereby become a commutative group.
+
+### Discover the rhythm
+
+A watch suggests more than positions. It suggests movement, order and recurrence.
+
+Select **Follow the rhythm** in the Dataflow Clock. Advance one beat at a time, or start the clock and change its speed.
+
+Description → Connection → Execution → Distribution → Consumption.
+
+Then the teaching cycle starts again. Description is its downbeat: the point that gives orientation to the whole cycle.
+
+These are conceptual responsibilities, not five mandatory sequential runtime stages. A description can be constructed once and connected many times. Execution may receive information from an independently active producer. Distribution can be individual or shared, and consumption can occur many times within one connection. Real pipelines do not move through the five concepts at equally spaced intervals or necessarily return to Description after each value.
+
+### Now we have introduced Time
+
+Try playing the rhythm slowly and then quickly. The order of the concepts remains the same, but the timing changes.
+
+Consider two illustrative histories with the same values:
+
+| Value | History A | History B |
+|---|---:|---:|
+| a | 1 s | 2 s |
+| b | 2 s | 4 s |
+| c | 3 s | 6 s |
+
+Same values, different time relationships. A stream's behavior cannot be fully understood just by looking at its values. We can describe a value history as a sequence of time–value pairs; a full reactive computation also needs connection and terminal information.
+
+In RxJS, sources and schedulers supply the timing context; operators describe temporal policies. Our watch's adjustable beat is an illustration, not a universal RxJS clock.
+
+We have discovered three dimensions of the course without learning a single operator:
+
+| Dimension | Question |
+|---|---|
+| Value | What flows? |
+| Time | When does it flow? |
+| Execution | How does the computation run? |
+
+### Look — RxJS can be understood through Algebra
+
+The watch game demonstrates how an abstract construction can be transferred to another set of elements. It gives us an intuitive opening, not a proof that RxJS itself is modular arithmetic.
+
+The real algebra of RxJS emerges when we compose typed Observable descriptions, discover relationships between operators, specify their laws and verify the behavior of the resulting expressions.
+
+**The Arithmetic Clock introduces Algebra. The transition introduces Abstraction. The Dataflow Clock introduces RxJS. Its rhythm introduces Time.**
+
+You have already experienced the basic idea. Now we can give it a more precise mathematical foundation.
 
 ## Learning objectives
 
@@ -57,7 +159,7 @@ We will distinguish mathematical equations from operational rules (what an RxJS 
 
 ## 3. The Clock Algebra — our Algebra Watch
 
-Use the twelve clock positions 0 through 11, displaying 0 as 12. Define:
+Return to our opening Arithmetic Clock, now with the mathematical terminology. Use the twelve clock positions 0 through 11, displaying 0 as 12. Define:
 
 ```text
 a ⊕ b = (a + b) mod 12
